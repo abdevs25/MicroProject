@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oxygen Gym | Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Oxygen Gym</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="membership.html">Membership Plans</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="logout.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="profile">
+            <h2>User Profile</h2>
+            <div class="profile-info">
+                <p><strong>Name:</strong> John Doe</p>
+                <p><strong>Email:</strong> johndoe@example.com</p>
+                <p><strong>Membership Plan:</strong> Premium</p>
+            </div>
+            <h3>Membership Management</h3>
+            <button class="btn">Upgrade Plan</button>
+            <button class="btn">Cancel Membership</button>
+
+            <h3>Fine Calculator</h3>
+            <label for="days-late">Days Late:</label>
+            <input type="number" id="days-late" min="0">
+            <button class="btn" onclick="calculateFine()">Calculate Fine</button>
+            <p id="fine-result"></p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

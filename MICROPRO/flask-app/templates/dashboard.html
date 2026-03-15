@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('https://images.unsplash.com/photo-1623874106686-5be2b325c8f1?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center fixed;
+            background-size: cover;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .header {
+            width: 100%;
+            text-align: center;
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+            background: rgba(0, 0, 0, 0.7);
+        }
+        .sidebar {
+            width: 250px;
+            background: rgba(0, 0, 0, 0.9);
+            height: 100vh;
+            padding-top: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: fixed;
+            left: 0;
+            top: 0;
+        }
+        .sidebar a, .membership-icon {
+            display: block;
+            background: #6ad2dd;
+            color: #000000;
+            padding: 15px;
+            margin: 10px 0;
+            width: 80%;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        .sidebar a:hover, .membership-icon:hover {
+            background: #009cc7;
+        }
+        .membership-dropdown, .info-dropdown {
+            display: none;
+            background: rgba(0, 0, 0, 0.9);
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            text-align: left;
+            width: 80%;
+            color: #ffcc00;
+        }
+        .info-button {
+            display: block;
+            background: #ffcc00;
+            color: #000;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            text-align: center;
+        }
+        .contact-sidebar {
+            width: 250px;
+            background: rgba(0, 0, 0, 0.9);
+            height: 100vh;
+            padding-top: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: fixed;
+            right: 0;
+            top: 0;
+        }
+        .contact-sidebar h2, .contact-sidebar p {
+            color: #6ad2dd;
+            text-align: center;
+        }
+    </style>
+    <script>
+        function toggleDropdown() {
+            let dropdown = document.getElementById("membershipDropdown");
+            dropdown.style.display = dropdown.style.display === "block" ? "none" : "block";
+        }
+        function toggleInfo() {
+            let info = document.getElementById("infoDropdown");
+            info.style.display = info.style.display === "block" ? "none" : "block";
+        }
+    </script>
+</head>
+<body>
+    <div class="header">Fitness Club</div>
+    <div class="sidebar">
+        <a href="#profile">Profile</a>
+        <a href="#payment-history">Payment History</a>
+        <a href="#goals">Goals</a>
+        <div class="membership-icon" onclick="toggleDropdown()">Membership Type</div>
+        <div id="membershipDropdown" class="membership-dropdown">
+            <p>Platinum Membership - Rs 2000</p>
+            <p>Gold Membership - Rs 1000</p>
+            <p>Silver Membership - Rs 750</p>
+            <div class="info-button" onclick="toggleInfo()">Info</div>
+            <div id="infoDropdown" class="info-dropdown">
+                <p><strong>Platinum Membership:</strong> Gym trainer, 24*7 access to all equipment.</p>
+                <p><strong>Gold Membership:</strong> Gym trainer, 24*7, no access to cardio equipment.</p>
+                <p><strong>Silver Membership:</strong> Access to bodybuilding equipment, no gym trainer.</p>
+            </div>
+        </div>
+        <a href="/register">Register New Member</a>
+        <a href="{{ url_for('logout') }}">Logout</a>
+    </div>
+
+    <div class="contact-sidebar">
+        <h2>Contact Us</h2>
+        <p>📞 +91 9678542674</p>
+        <p>📧 fitnessclub101@gmail.com</p>
+    </div>
+</body>
+</html>

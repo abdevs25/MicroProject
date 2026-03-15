@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gym | Sign Up</title>
+    <link rel="stylesheet" href="C:\Users\hp\project\login.html"/>
+    <link rel="stylesheet" type="text/css" href="C:\Users\hp\project\login.html">
+    <style>
+        body {
+            background: linear-gradient(135deg, #1BFFFF, #2E3192);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .signup-container {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+        }
+        .signup-header h1 {
+            color: #333;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-control {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        .btn-primary {
+            background: #FF512F;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+        }
+        .btn-primary:hover {
+            background: #DD2476;
+        }
+        .signup-bottom-links {
+            margin-top: 10px;
+        }
+        .signup-bottom-links a {
+            color: #FF512F;
+            text-decoration: none;
+            display: block;
+            margin: 5px 0;
+        }
+        .signup-bottom-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="signup-container">
+        <div class="signup-header">
+            <h1>Create an Account</h1>
+        </div>
+        <form action="#" method='post' id="signup-form">
+            <div class="form-group">
+                <input type="text" placeholder="Full Name" class="form-control" name="full_name" required>
+            </div>
+            <div class="form-group">
+                <input type="email" placeholder="Email" class="form-control" name="email" required>
+            </div>
+            <div class="form-group">
+                <input type="text" placeholder="User ID" class="form-control" name="user_id" minlength="6" required>
+            </div>
+            <div class="form-group">
+                <input type="password" name="password" class="form-control" minlength="6" required placeholder="Password">
+            </div>
+            <div class="form-group">
+                <button type="submit" name="btnSignup" class="btn btn-primary">
+                    Sign Up
+                </button>
+            </div>
+        </form>
+        <div class="signup-bottom-links">
+            <a href="/login" class="link">Already have an account? Login</a>
+        </div>
+    </div>
+</body>
+</html>
